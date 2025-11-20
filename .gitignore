@@ -1,0 +1,4 @@
+.zig-cache
+libs/zigimg
+zig-out
+notes.txt
